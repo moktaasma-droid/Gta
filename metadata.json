@@ -1,0 +1,6 @@
+{
+  "name": "Palm Coast",
+  "description": "Open-world 3D coastal city driving and pursuit action game with physically based rendering, dynamic sunset-to-midnight lighting, traffic, and police chases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
